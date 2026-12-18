@@ -78,7 +78,7 @@
             zoomControl: false,
         }).setView(CFG.centro, 18);
 
-        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
             attribution: '&copy; OpenStreetMap',
             maxZoom: 20,
         }).addTo(mapa);
