@@ -349,7 +349,7 @@ const osmSnap = {
     function initMapa() {
         mapa = L.map('routeMap', { zoomControl: false }).setView(CAMPUS_CENTER, CAMPUS_ZOOM);
 
-        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
             attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
             maxZoom: 20,
         }).addTo(mapa);

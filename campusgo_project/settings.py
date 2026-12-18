@@ -146,6 +146,9 @@ STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
 MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
 
+# OSM exige Referer en las peticiones de tiles; el default de Django (same-origin) lo quita
+SECURE_REFERRER_POLICY = 'strict-origin-when-cross-origin'
+
 # Seguridad solo en producción
 if not DEBUG:
     SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
